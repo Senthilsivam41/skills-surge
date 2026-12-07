@@ -12,6 +12,52 @@ A registry of agent skills. Each skill is a folder under `skills/` with a `SKILL
 
 Point the agent at [skills/html-installable-app/SKILL.md](skills/html-installable-app/SKILL.md). The page must be served over `http://127.0.0.1` or `https://`. Opening the HTML file directly cannot install the app.
 
+### Prerequisites
+
+Install Git, Python 3, and Chrome or Edge. The updater uses the Python standard library, so there is no `pip` package to install. Confirm each tool after it is installed:
+
+```bash
+git --version
+python3 --version
+```
+
+On Windows, `py -3 --version` is the Python check when `python3` is not on `PATH`.
+
+**macOS** (Homebrew):
+
+```bash
+brew install git python@3
+brew install --cask google-chrome
+brew install --cask microsoft-edge
+```
+
+Install [Homebrew](https://brew.sh) first when `brew` is missing. Git is also available from `xcode-select --install`.
+
+**Windows** (winget):
+
+```powershell
+winget install --id Git.Git -e --source winget
+winget install --id Python.Python.3.13 -e --source winget
+winget install --id Google.Chrome -e --source winget
+winget install --id Microsoft.Edge -e --source winget
+```
+
+Edge is already present on many Windows machines. Install Chrome or Edge, not both, when one of them is already installed.
+
+To serve a remote commit with `--from-remote`, the machine's git profile must already be able to read that remote. When it cannot, install GitHub CLI and sign in:
+
+```bash
+brew install gh
+gh auth login
+```
+
+```powershell
+winget install --id GitHub.cli -e --source winget
+gh auth login
+```
+
+The folder reader works without that sign-in.
+
 On each open, the app reads the files in a local repo folder. Start the reader from this repository:
 
 ```bash
