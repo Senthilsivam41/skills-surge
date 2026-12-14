@@ -8,6 +8,7 @@ A registry of agent skills. Each skill is a folder under `skills/` with a `SKILL
 | :--- | :--- | :--- |
 | `html-installable-app` | [skills/html-installable-app](skills/html-installable-app) | Turns an HTML page into an installable app for macOS and Windows, from Chrome, Edge, or another browser, on localhost or a website. Each open installs the latest files from the local repo folder. |
 | `coding-agent-brief` | [skills/coding-agent-brief](skills/coding-agent-brief) | Turns a feature idea, bug note, PRD, or spec into a coding-agent prompt with exit-code checks, Given/When/Then criteria, and stop conditions. |
+| `tweet-to-system-design-slide` | [skills/tweet-to-system-design-slide](skills/tweet-to-system-design-slide) | Converts concise technical or system-design tweets into a single 1280×720 HTML/SVG comparison slide. |
 
 ## html-installable-app
 
@@ -72,6 +73,10 @@ python3 skills/html-installable-app/scripts/git-app-update.py --repo <local-repo
 ## coding-agent-brief
 
 Point the agent at [skills/coding-agent-brief/SKILL.md](skills/coding-agent-brief/SKILL.md) and paste a feature idea, bug note, PRD, or spec. It returns a copy-pasteable prompt. Done is a command exit code, a concrete Given/When/Then result, or a numeric threshold on a frozen dataset.
+
+## tweet-to-system-design-slide
+
+Point the agent at [skills/tweet-to-system-design-slide/SKILL.md](skills/tweet-to-system-design-slide/SKILL.md) and paste a technical or system-design tweet. It returns one 1280×720 HTML/SVG comparison slide: a short title, a failure-mode subtitle, two architecture columns, and a one-line takeaway.
 
 ## Layout
 
