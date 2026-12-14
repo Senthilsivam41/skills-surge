@@ -7,6 +7,8 @@ A registry of agent skills. Each skill is a folder under `skills/` with a `SKILL
 | Skill | Folder | What it does |
 | :--- | :--- | :--- |
 | `html-installable-app` | [skills/html-installable-app](skills/html-installable-app) | Turns an HTML page into an installable app for macOS and Windows, from Chrome, Edge, or another browser, on localhost or a website. Each open installs the latest files from the local repo folder. |
+| `coding-agent-brief` | [skills/coding-agent-brief](skills/coding-agent-brief) | Turns a feature idea, bug note, PRD, or spec into a coding-agent prompt with exit-code checks, Given/When/Then criteria, and stop conditions. |
+| `tweet-to-system-design-slide` | [skills/tweet-to-system-design-slide](skills/tweet-to-system-design-slide) | Converts concise technical or system-design tweets into a single 1280×720 HTML/SVG comparison slide. |
 
 ## html-installable-app
 
@@ -67,6 +69,14 @@ python3 skills/html-installable-app/scripts/git-app-update.py --repo <local-repo
 `GET http://127.0.0.1:8765/latest` returns those files and a hash of their bytes. When the hash changes, the installed app reloads onto the new files. If the reader is not running, the app keeps its last copy.
 
 `--from-remote` fetches `origin HEAD` with the git profile already on the machine and serves that commit. The script does not store a token. If the fetch fails, run the command without `--from-remote` and it serves the folder.
+
+## coding-agent-brief
+
+Point the agent at [skills/coding-agent-brief/SKILL.md](skills/coding-agent-brief/SKILL.md) and paste a feature idea, bug note, PRD, or spec. It returns a copy-pasteable prompt. Done is a command exit code, a concrete Given/When/Then result, or a numeric threshold on a frozen dataset.
+
+## tweet-to-system-design-slide
+
+Point the agent at [skills/tweet-to-system-design-slide/SKILL.md](skills/tweet-to-system-design-slide/SKILL.md) and paste a technical or system-design tweet. It returns one 1280×720 HTML/SVG comparison slide: a short title, a failure-mode subtitle, two architecture columns, and a one-line takeaway.
 
 ## Layout
 
