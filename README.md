@@ -72,6 +72,14 @@ python3 skills/html-installable-app/scripts/git-app-update.py --repo <local-repo
 
 ## coding-agent-brief
 
+The skill is its own folder, [skills/coding-agent-brief](skills/coding-agent-brief). Install steps for Cursor / Grok Build, Claude, and ChatGPT are in [skills/coding-agent-brief/INSTALL.md](skills/coding-agent-brief/INSTALL.md).
+
+From this repository, copy the skill into the home folders those products read:
+
+```bash
+python3 skills/coding-agent-brief/scripts/install.py --all
+```
+
 Point the agent at [skills/coding-agent-brief/SKILL.md](skills/coding-agent-brief/SKILL.md) and paste a feature idea, bug note, PRD, or spec. It returns a copy-pasteable prompt. Done is a command exit code, a concrete Given/When/Then result, or a numeric threshold on a frozen dataset.
 
 ## tweet-to-system-design-slide
