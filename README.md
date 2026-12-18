@@ -6,6 +6,7 @@ A registry of agent skills. Each skill is a folder under `skills/` with a `SKILL
 
 | Skill | Folder | What it does |
 | :--- | :--- | :--- |
+| `agentic-ai-workflow` | [skills/agentic-ai-workflow](skills/agentic-ai-workflow) | Designs and tests LangChain and LangGraph agents with document retrieval, guardrails, evaluation, and gateway fallback. |
 | `html-installable-app` | [skills/html-installable-app](skills/html-installable-app) | Turns an HTML page into an installable app for macOS and Windows, from Chrome, Edge, or another browser, on localhost or a website. Each open installs the latest files from the local repo folder. |
 | `coding-agent-brief` | [skills/coding-agent-brief](skills/coding-agent-brief) | Turns a feature idea, bug note, PRD, or spec into a coding-agent prompt with exit-code checks, Given/When/Then criteria, and stop conditions. |
 | `tweet-to-system-design-slide` | [skills/tweet-to-system-design-slide](skills/tweet-to-system-design-slide) | Converts concise technical or system-design tweets into a single 1280×720 HTML/SVG comparison slide. |
